@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        span {
+            color: red;
+        }
+        
+    </style>
+</head>
+
+<body>
+    <h1 align="center">javascript</h1>
+    <script>
+        document.write("<table border='2' align='center'width='500px'>");
+        document.write("<tr>");
+        document.write("<td>");
+        document.write("princepal amount");
+        document.write("</td>");
+        document.write("<td>");
+        document.write("Interest Rate");
+        document.write("</td>");
+        document.write("<td>");
+        document.write("Total interest");
+        document.write("</td>");
+        document.write("</tr>");
+
+
+        document.write("<tr>");
+        document.write("<td>");
+        let prn = prompt("enter princepal amount");
+        document.write("<span>"+prn+"</span>");
+        document.write("</td>");
+        document.write("<td>");
+        let roi = prompt("enter interest rate");
+        document.write("<span>"+roi+"</span>")
+        document.write("</td>");
+        document.write("<td>");
+        document.write("<span>"+ prn * roi / 100 + "</span>"); 
+        document.write("</td>");
+        document.write("</tr>");
+
+        document.write("</table>"); 
+    </script>
+
+
+</body>
+
+</html>
